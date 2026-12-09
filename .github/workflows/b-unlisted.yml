@@ -1,0 +1,8 @@
+name: b-unlisted
+on: [push, workflow_dispatch]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
